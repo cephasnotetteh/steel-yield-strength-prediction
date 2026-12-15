@@ -1,0 +1,23 @@
+# Python 3.11
+
+# Materials data and feature engineering
+matminer==0.10.1
+
+# Data manipulation and numerical computing
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+
+# Visualization
+matplotlib==3.11.2
+
+# Machine learning
+scikit-learn==1.9.1
+xgboost==3.2.0
+
+# Model interpretation
+shap==0.51.0
+
+# Jupyter notebook environment
+notebook==7.6.5
+ipykernel==7.4.0
